@@ -38,44 +38,53 @@ export const Route = createFileRoute("/")({
 const mediaCompare = [
   {
     medium: "Radio (FM)",
-    cpm: "₹18",
-    recall: "62%",
-    setup: "48 hrs",
-    local: "City + locality level",
-    note: "Sound builds memory. Frequency is affordable.",
+    cpm: "₹180–₹300",
+    setup: "3–7 working days",
+    advantage: "Local reach, frequency and audio recall",
     hero: true,
   },
   {
     medium: "Digital",
-    cpm: "₹95",
-    recall: "24%",
-    setup: "24 hrs",
-    local: "Pin-code level",
-    note: "Ad-blockers, scroll-past and bot traffic erode delivery.",
+    cpm: "₹40–₹180",
+    setup: "1–3 working days",
+    advantage: "Precision targeting and real-time measurement",
   },
   {
     medium: "Television",
-    cpm: "₹210",
-    recall: "48%",
-    setup: "7–10 days",
-    local: "Regional feed only",
-    note: "Powerful but priced out for local and mid-size brands.",
+    cpm: "₹80–₹500+",
+    setup: "5–10 working days",
+    advantage: "Mass reach and strong audiovisual impact",
   },
   {
     medium: "Outdoor",
-    cpm: "₹65",
-    recall: "31%",
-    setup: "10–15 days",
-    local: "Site specific",
-    note: "Fixed location, no message change, weather risk.",
+    cpm: "₹250–₹900+",
+    setup: "7–15 working days",
+    advantage: "High visibility in strategic locations",
   },
   {
     medium: "Print",
-    cpm: "₹120",
-    recall: "29%",
-    setup: "3–5 days",
-    local: "Edition level",
-    note: "One day of shelf life, declining young readership.",
+    cpm: "₹150–₹2,500+",
+    setup: "3–7 working days",
+    advantage: "Credibility and detailed brand communication",
+  },
+];
+
+const whyRadio = [
+  {
+    t: "Build frequency",
+    d: "Repeated spots help reinforce your brand message.",
+  },
+  {
+    t: "Reach local audiences",
+    d: "Plan campaigns around selected cities, stations and time bands.",
+  },
+  {
+    t: "Stay memorable",
+    d: "Combine music, voice and messaging to create distinctive audio advertising.",
+  },
+  {
+    t: "Make budgets work harder",
+    d: "Explore flexible station combinations and negotiated campaign packages.",
   },
 ];
 
@@ -83,28 +92,32 @@ const radioTypes = [
   {
     tag: "01",
     title: "FM Spot Advertising",
-    body: "10 / 15 / 30-second recorded jingles placed in prime drive-time bands. The workhorse of frequency.",
+    sub: "10 / 20 / 30 / 60-second radio commercials",
+    body: "Get your brand heard through professionally produced audio spots across leading private FM stations. Choose your preferred cities, languages, time bands and frequency to build awareness and recall.",
     img: dial,
     alt: "Illuminated analog radio tuning dial",
   },
   {
     tag: "02",
     title: "RJ Mentions & Live Reads",
-    body: "Your brand woven into an RJ's own voice — 3x higher trust than a produced spot, and no skip button.",
+    sub: "Your brand, delivered in the RJ's own voice",
+    body: "Bring your message into the conversation through live or recorded RJ mentions. Make your brand part of engaging radio shows with a more personal, conversational approach.",
     img: rjStudio,
     alt: "Radio jockey speaking into a studio microphone",
   },
   {
     tag: "03",
     title: "Sponsorships & Contests",
-    body: "Own a show, a countdown or a festival property. Callers, prizes and on-ground activation included.",
+    sub: "Become part of the shows your audience loves",
+    body: "Associate your brand with popular programmes, countdowns, special segments and listener contests. Explore branded integrations, giveaways and on-ground activations, subject to station availability and campaign requirements.",
     img: rjTwo,
     alt: "Energetic Indian radio jockey laughing on air",
   },
   {
     tag: "04",
-    title: "AIR, DTH & Digital Radio",
-    body: "All India Radio's rural reach, plus streaming radio, podcasts and in-car audio for urban top-ups.",
+    title: "All India Radio & Digital Audio",
+    sub: "Extend your reach beyond private FM",
+    body: "Connect with audiences through All India Radio and selected digital audio platforms. Explore government radio networks, streaming audio and other available audio advertising opportunities to complement your FM campaigns.",
     img: cityWaves,
     alt: "Night city skyline with radio signal waves from a broadcast tower",
   },
@@ -112,64 +125,72 @@ const radioTypes = [
 
 const caseStudies = [
   {
-    client: "Regional Jewellery Chain",
-    freq: "93.5 + 98.3",
-    headline: "4,100 walk-ins in a 21-day Akshaya Tritiya burst",
-    metrics: [
-      ["Spots aired", "1,860"],
-      ["Cost per walk-in", "₹214"],
-      ["ROAS", "7.4x"],
+    tag: "01",
+    client: "Regional Jewellery Brand",
+    headline: "A high-frequency Akshaya Tritiya campaign",
+    body: "A multi-station FM campaign combining drive-time spots with RJ mentions and live showroom integrations around the festive shopping period.",
+    approach: [
+      "Drive-time spot scheduling",
+      "RJ live reads and showroom integrations",
+      "Festive messaging across selected stations",
+      "Call-to-action directing listeners to stores",
     ],
-    body: "Drive-time saturation across two stations plus RJ live reads from inside the showroom on launch weekend.",
+    objective:
+      "Increase showroom awareness, visits and festive-period enquiries.",
   },
   {
-    client: "EdTech Admissions",
-    freq: "91.1 + 104.0",
-    headline: "31% lower cost-per-lead than paid search",
-    metrics: [
-      ["Leads", "12,400"],
-      ["CPL", "₹96"],
-      ["Cities", "9"],
+    tag: "02",
+    client: "EdTech Admissions Campaign",
+    headline: "Turning radio engagement into admission enquiries",
+    body: "A contest-led radio sponsorship supported by a dedicated missed-call response mechanism and digital retargeting in selected station catchments.",
+    approach: [
+      "Programme sponsorships",
+      "RJ-led contests and listener engagement",
+      "Dedicated missed-call number",
+      "Digital retargeting for interested audiences",
     ],
-    body: "Contest-led sponsorship with a vanity missed-call number, retargeted digitally against station catchments.",
+    objective: "Generate admission enquiries and support lead acquisition.",
   },
   {
-    client: "QSR Chain Launch",
-    freq: "92.7 + 104.8",
-    headline: "18 new outlets opened to day-one queues",
-    metrics: [
-      ["Reach", "1.9 Cr"],
-      ["Frequency", "8.2"],
-      ["Footfall lift", "+63%"],
+    tag: "03",
+    client: "QSR Outlet Launch",
+    headline: "Building awareness around new restaurant locations",
+    body: "A hyperlocal radio campaign using short promotional spots around lunch and dinner periods to build awareness of new outlet openings.",
+    approach: [
+      "Local station selection",
+      "Short-duration promotional spots",
+      "Meal-time scheduling",
+      "Outlet-specific offers and calls to action",
     ],
-    body: "Hyperlocal 10-second cut-ins two hours before lunch and dinner, geo-timed to each outlet's catchment.",
+    objective:
+      "Drive local awareness, opening-day visits and promotional redemptions.",
   },
 ];
 
 const whyUs = [
   {
-    t: "Rate card leverage",
-    d: "₹120 Cr+ of annual radio billing means we buy at network deal rates and pass the delta to you.",
+    t: "Smarter Media Negotiation",
+    d: "We work with radio stations and media partners to explore competitive rates, negotiate campaign packages and maximise the value of your advertising budget.",
   },
   {
-    t: "Planning, not order-taking",
-    d: "We model reach vs frequency per city before a single spot is booked. You see the math.",
+    t: "Planning, Not Just Booking",
+    d: "Every campaign starts with a media strategy. We evaluate city-wise audiences, station selection, time bands and spot frequency to build a plan around your objectives.",
   },
   {
-    t: "Creative in-house",
-    d: "Scriptwriting, voice casting in 11 languages, jingle production and mastering — no vendor chain.",
+    t: "Creative That Gets Heard",
+    d: "From radio scripts and voice casting to jingles and audio production, we help transform your brand message into engaging audio experiences across multiple languages.",
   },
   {
-    t: "Proof of airing",
-    d: "Third-party monitored logs, spot-by-spot, with make-goods claimed on your behalf automatically.",
+    t: "Campaign Execution & Proof of Airing",
+    d: "We coordinate campaign execution and help track scheduled spots through available station logs, airing confirmations and campaign reports. We also follow up on missed spots and applicable make-goods.",
   },
   {
-    t: "Attribution built in",
-    d: "Unique numbers, promo codes and geo-lift studies so radio stops being a black box.",
+    t: "Measurement Beyond Broadcast",
+    d: "Radio campaigns should deliver more than airtime. We can incorporate dedicated phone numbers, promotional codes, landing pages and other response-tracking methods to understand campaign performance.",
   },
   {
-    t: "One team, 76 cities",
-    d: "Metro to Tier-3, private FM to AIR — a single plan, a single invoice, a single point of contact.",
+    t: "One Team. Multiple Markets.",
+    d: "From major metros to emerging markets, we coordinate radio advertising opportunities across cities and available private FM and All India Radio networks through one central point of contact.",
   },
 ];
 
@@ -177,37 +198,6 @@ function Index() {
   useReveal();
   return (
     <div className="min-h-screen bg-background">
-
-      {/* NAV */}
-      <header className="sticky top-0 z-50 border-b border-border/60 bg-background/85 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
-          <a href="#top" className="flex items-center gap-2">
-            <span className="flex h-8 items-end gap-[2px]">
-              {[0, 1, 2, 3].map((i) => (
-                <span
-                  key={i}
-                  className="eq-bar h-full w-[3px] rounded-sm bg-primary"
-                  style={{ animationDelay: `${i * 0.14}s` }}
-                />
-              ))}
-            </span>
-            <span className="display text-2xl tracking-wide">SMARTADS</span>
-          </a>
-          <nav className="hidden items-center gap-7 text-xs uppercase tracking-[0.18em] text-muted-foreground md:flex">
-            <a href="#tuner" className="hover:text-primary">Stations</a>
-            <a href="#types" className="hover:text-primary">Formats</a>
-            <a href="#compare" className="hover:text-primary">Why radio</a>
-            <a href="#work" className="hover:text-primary">Work</a>
-          </nav>
-          <a
-            href="#plan"
-            className="btn-amber rounded-md px-4 py-2 font-dial text-[11px] font-bold uppercase tracking-[0.18em]"
-          >
-            Free plan
-          </a>
-        </div>
-      </header>
-
       {/* HERO */}
       <section id="top" className="relative overflow-hidden">
         <img
@@ -220,7 +210,7 @@ function Index() {
         <div className="absolute inset-0 bg-gradient-to-b from-background/70 via-background/85 to-background" />
         <div className="relative mx-auto max-w-6xl px-5 pb-20 pt-16 sm:pt-24">
           <p className="font-dial text-[11px] uppercase tracking-[0.4em] text-primary">
-            On air since 2009 · 76 cities · 40+ stations
+            On air since 2009
           </p>
           <h1 className="mt-5 max-w-4xl text-6xl sm:text-8xl lg:text-9xl">
             INDIA LISTENS.
@@ -231,15 +221,17 @@ function Index() {
           </h1>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground">
             SmartAds is a radio-first advertising agency. We plan, negotiate,
-            produce and monitor FM campaigns that put your brand in 51 crore
-            pairs of ears every week — for a fraction of TV or digital CPM.
+            produce and monitor FM campaigns that connect your brand with
+            audiences across India. From selecting the right stations and time
+            slots to creating impactful radio commercials, we make every
+            broadcast count.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
               href="#plan"
               className="btn-amber rounded-md px-7 py-3.5 font-dial text-sm font-bold uppercase tracking-[0.18em]"
             >
-              Get my free radio plan
+              Get your free radio media plan
             </a>
             <a
               href="#tuner"
@@ -251,10 +243,10 @@ function Index() {
 
           <dl className="mt-14 grid max-w-3xl grid-cols-2 gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-4">
             {[
-              ["51 Cr", "Weekly listeners"],
-              ["₹18", "Avg. radio CPM"],
+              ["76", "Cities covered"],
+              ["40+", "Radio stations"],
               ["1,400+", "Campaigns aired"],
-              ["7.4x", "Best-case ROAS"],
+              ["360°", "Campaign planning & monitoring"],
             ].map(([v, k]) => (
               <div key={k} className="bg-surface p-4">
                 <dt className="font-dial text-3xl text-primary">{v}</dt>
@@ -328,6 +320,9 @@ function Index() {
                 </div>
                 <div className="p-6">
                   <h3 className="text-3xl">{t.title}</h3>
+                  <p className="mt-2 text-sm font-semibold text-foreground">
+                    {t.sub}
+                  </p>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                     {t.body}
                   </p>
@@ -344,23 +339,21 @@ function Index() {
           Media benchmark
         </p>
         <h2 className="mt-3 max-w-3xl text-5xl sm:text-6xl">
-          WHY RADIO BEATS DIGITAL, TV, OUTDOOR & PRINT
+          WHY RADIO DESERVES A PLACE IN YOUR MEDIA MIX
         </h2>
         <p className="mt-4 max-w-2xl text-sm text-muted-foreground">
-          Indicative Indian market averages for a mid-size multi-city campaign.
-          Radio wins on cost of frequency — and frequency is what builds recall.
+          Indicative Indian advertising benchmarks. Actual rates and campaign
+          timelines vary by city, audience, inventory and media partner.
         </p>
 
         <div className="mt-10 overflow-x-auto rounded-xl border border-border">
-          <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+          <table className="w-full min-w-[720px] border-collapse text-left text-sm">
             <thead>
               <tr className="bg-surface-2 font-dial text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
                 <th className="p-4">Medium</th>
-                <th className="p-4">CPM</th>
-                <th className="p-4">Ad recall</th>
-                <th className="p-4">Go-live</th>
-                <th className="p-4">Targeting</th>
-                <th className="p-4">Reality check</th>
+                <th className="p-4">Indicative CPM</th>
+                <th className="p-4">Typical Go-live</th>
+                <th className="p-4">Key Advantage</th>
               </tr>
             </thead>
             <tbody>
@@ -375,24 +368,43 @@ function Index() {
                     {m.medium}
                   </td>
                   <td className="p-4 font-dial tabular-nums">{m.cpm}</td>
-                  <td className="p-4 font-dial tabular-nums">{m.recall}</td>
                   <td className="p-4">{m.setup}</td>
-                  <td className="p-4">{m.local}</td>
-                  <td className="p-4 text-muted-foreground">{m.note}</td>
+                  <td className="p-4 text-muted-foreground">{m.advantage}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
+
+        <h3 className="mt-14 font-dial text-xs uppercase tracking-[0.35em] text-signal">
+          Why brands choose radio
+        </h3>
+        <ul className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {whyRadio.map((w) => (
+            <li key={w.t} className="rounded-xl border border-border bg-card p-5">
+              <p className="text-sm font-semibold text-foreground">{w.t}:</p>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                {w.d}
+              </p>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {/* CASE STUDIES */}
       <section id="work" className="border-y border-border bg-surface/40 py-20">
         <div className="mx-auto max-w-6xl px-5">
           <p className="font-dial text-[11px] uppercase tracking-[0.35em] text-signal">
-            Case studies
+            Campaign scenarios
           </p>
-          <h2 className="mt-3 text-5xl sm:text-6xl">CAMPAIGNS THAT PAID BACK</h2>
+          <h2 className="mt-3 text-5xl sm:text-6xl">
+            ILLUSTRATIVE CAMPAIGN SCENARIOS
+          </h2>
+          <p className="mt-4 max-w-2xl text-sm text-muted-foreground">
+            See how strategically planned radio campaigns can support different
+            business objectives. The scenarios below are illustrative, not
+            verified client results.
+          </p>
           <div className="mt-10 grid gap-6 lg:grid-cols-3">
             {caseStudies.map((c) => (
               <article
@@ -401,22 +413,31 @@ function Index() {
               >
                 <div className="flex items-center justify-between font-dial text-[11px] uppercase tracking-[0.2em]">
                   <span className="text-muted-foreground">{c.client}</span>
-                  <span className="text-primary">{c.freq}</span>
+                  <span className="text-primary">{c.tag}</span>
                 </div>
-                <h3 className="mt-4 text-3xl leading-none">{c.headline}</h3>
+                <h3 className="mt-4 text-2xl leading-snug">{c.headline}</h3>
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
                   {c.body}
                 </p>
-                <dl className="mt-6 grid grid-cols-3 gap-px overflow-hidden rounded-lg border border-border bg-border">
-                  {c.metrics.map(([k, v]) => (
-                    <div key={k} className="bg-surface p-3">
-                      <dt className="text-[10px] uppercase tracking-[0.12em] text-muted-foreground">
-                        {k}
-                      </dt>
-                      <dd className="mt-1 font-dial text-lg text-primary">{v}</dd>
-                    </div>
-                  ))}
-                </dl>
+                <div className="mt-6 rounded-lg border border-border bg-surface p-4">
+                  <p className="font-dial text-[10px] uppercase tracking-[0.2em] text-signal">
+                    Campaign approach
+                  </p>
+                  <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
+                    {c.approach.map((a) => (
+                      <li key={a} className="flex gap-3">
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
+                        <span>{a}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-4 border-t border-border pt-3 text-sm">
+                    <span className="font-semibold text-foreground">
+                      Objective:
+                    </span>{" "}
+                    <span className="text-muted-foreground">{c.objective}</span>
+                  </p>
+                </div>
               </article>
             ))}
           </div>
@@ -429,7 +450,7 @@ function Index() {
           Why SmartAds
         </p>
         <h2 className="mt-3 max-w-3xl text-5xl sm:text-6xl">
-          THE BEST RADIO AGENCY IS THE ONE THAT SHOWS ITS WORKING
+          THE BEST RADIO AGENCY IS THE ONE THAT SHOWS ITS WORK.
         </h2>
         <div className="mt-10 grid gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
           {whyUs.map((w, i) => (
@@ -444,6 +465,9 @@ function Index() {
             </div>
           ))}
         </div>
+        <p className="mt-12 text-center font-dial text-sm uppercase tracking-[0.35em] text-primary">
+          SmartAds — Making every broadcast count.
+        </p>
       </section>
 
       {/* LEAD MAGNET + FORM */}
@@ -454,7 +478,7 @@ function Index() {
               Free download included
             </p>
             <h2 className="mt-3 text-5xl sm:text-6xl">
-              THE 2026 INDIA FM RATE & REACH REPORT
+              THE {new Date().getFullYear()} INDIA FM RATE &amp; REACH REPORT
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
               46 pages. Every major station, city by city: prime-time rates,
@@ -488,21 +512,6 @@ function Index() {
           <LeadForm />
         </div>
       </section>
-
-      {/* FOOTER */}
-      <footer className="border-t border-border">
-        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-10 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <p className="display text-2xl">SMARTADS</p>
-            <p className="mt-1 text-xs text-muted-foreground">
-              Radio-first advertising agency · Mumbai · Delhi · Bengaluru
-            </p>
-          </div>
-          <p className="font-dial text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-            hello@smartads.in · +91 98200 00000
-          </p>
-        </div>
-      </footer>
     </div>
   );
 }

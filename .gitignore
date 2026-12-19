@@ -30,3 +30,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Vercel build output
+.vercel/
+
+# npm lockfile (project uses bun)
+package-lock.json

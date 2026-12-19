@@ -316,7 +316,8 @@ export function ReportPreview({ lead, onReset }: { lead: Lead; onReset: () => vo
         {busy ? "Generating…" : "Download PDF report ↓"}
       </button>
       <p className="mt-3 text-center text-[11px] text-muted-foreground">
-        Includes the station mix, spend split and the 2026 FM rate benchmarks.
+        Includes the station mix, spend split and the{" "}
+        {new Date().getFullYear()} FM rate benchmarks.
       </p>
     </div>
   );
