@@ -1,4 +1,3 @@
-import { createFileRoute } from "@tanstack/react-router";
 import { FrequencyTuner } from "@/components/FrequencyTuner";
 import { useReveal } from "@/hooks/useReveal";
 import { LeadForm } from "@/components/LeadForm";
@@ -7,33 +6,6 @@ import rjStudio from "@/assets/rj-studio.jpg";
 import rjTwo from "@/assets/rj-two.jpg";
 import dial from "@/assets/dial.jpg";
 import cityWaves from "@/assets/city-waves.jpg";
-
-export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      {
-        title: "SmartAds — India's Radio Advertising Agency | FM Ad Planning",
-      },
-      {
-        name: "description",
-        content:
-          "SmartAds plans and buys radio advertising across 40+ FM stations in India. Tune the dial, compare stations, and get a free media plan in 24 hours.",
-      },
-      {
-        property: "og:title",
-        content: "SmartAds — India's Radio Advertising Agency",
-      },
-      {
-        property: "og:description",
-        content:
-          "Compare 40+ Indian FM stations, RJ mentions and rates. Free radio media plan in 24 hours.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
-  component: Index,
-});
 
 const mediaCompare = [
   {
@@ -194,7 +166,7 @@ const whyUs = [
   },
 ];
 
-function Index() {
+export default function App() {
   useReveal();
   return (
     <div className="min-h-screen bg-background">
